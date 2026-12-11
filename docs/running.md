@@ -1,5 +1,5 @@
 # Table of contents
-1. [Introduction](#intro)
+1. [Overview](#intro)
 2. [Setup](#setup)
     1. [System requirements](#requirements)
     2. [Creating run configuration](#configuration)
@@ -29,7 +29,7 @@
     2. [Model output](#qaqc_modeloutput)
 9. [Reference links](#references)
 
-# Introduction <a name="intro"></a>
+# Overview <a name="intro"></a>
 The goal of this file is to provide an overview of the setup and resources
 required to develop the tables, graphics, and animations provided to King
 County for the evaluation of nutrient loading impacts. The data to create
@@ -38,6 +38,8 @@ Stefano Mazzilli at Puget Sound Institute. Please email [Stefano
 Mazzilli](mailto:smazzilli@uw.edu) with comments, suggestions, and/or
 corrections to the code or documentation, or submit an issue here on
 Github.
+
+Project information is in the [global README](../README.md).
 
 # Setup <a name="setup"></a>
 ## Requirements <a name="requirements"></a>
@@ -136,6 +138,9 @@ State variable names are the same as what the FVCOM-ICM model itself uses:
 
 # Dissolved Oxygen Workflows <a name="doxg"></a>
 
+These produce outputs similar to those used in the 2023 report [Nutrient
+Reduction Scenario Modeling: Whidbey Region](https://www.pugetsoundinstitute.org/wp-content/uploads/2024/02/Whidbey_Technical-Memo.pdf).
+
 ## DO Below Threshold (calc\_below\_threshold)
 
 The script `calc_below_threshold.py` uses the master shapefile to compute
@@ -176,6 +181,10 @@ This script directly invokes the computational functions of
 the daily volumes below various DO thresholds rather than a single one.
 
 # Metabolic Index Workflows <a name="mi"></a>
+
+These were used to generate the outputs in the report [Specifying species-specific
+changes in aerobic habitat associated with seasonal dissolved oxygen depression
+in Puget Sound and the Straits](https://www.pugetsoundinstitute.org/wp-content/uploads/2026/07/2026-Quantifying-species-specific-changes-in-aerobic-habitat-associated-with-seasonal-dissolved-oxygen-depression-in-Puget-Sound-and-the-Straits.pdf).
 
 ## DO Saturation (DO\_Saturation)
 
