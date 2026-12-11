@@ -19,8 +19,7 @@ Please contact Stefano (mazzilli@uw.edu) if you intend to use this code, wish to
 
 ## License and Copyright
 All contents in this repository copyright (c) 2022-2026 by University of
-Washington and created by Rachael D. Mueller/Ben Roberts (unless otherwise
-specified) in collaboration with the [Project
+Washington and, unless otherwise specified, created by Ben Roberts with earlier contributions from Rachael D. Mueller in collaboration with the [Project
 Contributors](docs/CONTRIBUTORS.rst) at the [University of Washington's
 Puget Sound Institute](https://www.pugetsoundinstitute.org). This work was
 funded by King County.
