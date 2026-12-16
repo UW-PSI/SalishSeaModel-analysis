@@ -3,6 +3,7 @@ channels:
   - conda-forge
   - defaults
 dependencies:
+  - python>=3.9
   - matplotlib
   - scipy
   - netcdf4
@@ -18,6 +19,8 @@ dependencies:
   - dask
   # For improved performance using process_netcdf
   - h5netcdf
+  # Recent versions of h5netcdf removed this hard dependency but it's still needed
+  - h5py
   - gsw
   # Recommend this one to prevent strange reprojection problems, but it consumes a lot of space
   - proj-data
